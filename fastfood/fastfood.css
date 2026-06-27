@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+
+}
+.font{
+     font-family: "Dancing Script";
+}
+.zoom:hover{
+    transition: 0.3s;
+    transform: scale(1.2);
+}
+.img-box{
+        /* border-radius: 0px 0px 0px 70px;
+        background-color: red;
+         */
+    height: 215px;     
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 0 0 45px;
+    background-color: #f1f2f3;
+    margin: -1px;
+    
+}
+.img-box:hover .zoom2{
+    transition: 0.3s;
+    transform: scale(1.2);
+}
+.mapdata iframe
+{
+    width: 100%;
+    
+}
+.hovera:hover{
+    background-color: #ffbe33;
+    transition: 0.3s;
+}

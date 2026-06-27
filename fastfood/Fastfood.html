@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Food Restaurant</title>
+    <link rel="shortcut icon" href="favicon.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="fastfood.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+
+    <div class="position-relative min-vh-100 w-100 overflow-hidden text-white pb-5">
+
+        <img src="hero-bg.jpg" class="position-absolute top-0 start-0 w-100 h-100"
+            style="object-fit: cover; z-index: -1;" alt="Background">
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-transparent py-3">
+            <div class="container">
+                <a class="navbar-brand" href="C:\Users\HP\Desktop\alram\May\day4\fastfood\Fastfood.html">
+                    <img src="logo.png" alt="Logo" width="90" height="24">
+                </a>
+                <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-center">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="C:\Users\HP\Desktop\alram\May\day4/fastfood/fastfoodmenu.html">MENU</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="C:\Users\HP\Desktop\alram\May\day4\fastfood\fastfoodabout.html">ABOUT</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="file:///C:/Users/HP/Desktop/alram/May/day4/fastfood/fastfoodbooktable.html">BOOKTABLE</a>
+                        </li>
+                    </ul>
+                    <div
+                        class="d-flex flex-column flex-lg-row align-items-center justify-content-center gap-3 ms-lg-4 mt-3 mt-lg-0">
+                        <a class="text-white fs-4 text-decoration-none" href="#"><i class="fa-solid fa-user"></i></a>
+                        <a class="text-white fs-4 text-decoration-none" href="#"><i
+                                class="fa-solid fa-cart-shopping"></i></a>
+                        <a class="text-white fs-4 text-decoration-none" href="#"><i
+                                class="fa-solid fa-magnifying-glass"></i></a>
+                        <button class="btn btn-warning rounded-pill px-4 mx-2 text-white" type="button">Order
+                            Online</button>
+
+                        <!-- Modal Button -->
+                        <button type="button" class="btn btn-warning rounded-circle shadow " data-bs-toggle="modal"
+                            data-bs-target="#exampleModal">
+                            <i class="fa-brands fa-wpforms"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div class="container mt-5 pt-lg-5">
+            <div id="customCarousel1" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col-md-8 col-lg-6">
+                                <h1 class="font fw-bold mb-3" data-aos="fade-right"
+    data-aos-offset="10"
+    data-aos-delay="50"
+    data-aos-duration="20"
+    data-aos-easing="ease-in-out"
+    data-aos-mirror="true"
+    data-aos-once="true"
+    data-aos-anchor-placement="top-center">Fast Food Restaurant</h1>
+                                <p class="fs-5 mb-4 text-light" style="opacity: 0.8;">
+                                    Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente
+                                    ad mollitia laborum quam quisquam esse error unde. Tempora ex
+                                        doloremque, labore, sunt repellat dolore, iste magni quos nihil ducimus libero
+                                    ipsam.
+                                </p>
+                                <button class="btn btn-warning rounded-pill px-5 py-2 fs-5 fw-bold" type="button" >Order
+                                    Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-md-8 col-lg-6">
+                                <h1 class="font fw-bold mb-3">Fast Food Restaurant</h1>
+                                <p class="fs-5 mb-4 text-light" style="opacity: 0.8;">
+                                    Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente
+                                    ad mollitia laborum quam quisquam esse error unde. Tempora ex
+                                    doloremque, labore, sunt repellat dolore, iste magni quos nihil ducimus libero
+                                    ipsam.
+                                </p>
+                                <button class="btn btn-warning rounded-pill px-5 py-2 fs-5 fw-bold" type="button">Order
+                                    Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-md-8 col-lg-6">
+                                <h1 class="font w-bold mb-3">Fast Food Restaurant</h1>
+                                <p class="fs-5 mb-4 text-light" style="opacity: 0.8;">
+                                    Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente
+                                    ad mollitia laborum quam quisquam esse error unde. Tempora ex
+                                    doloremque, labore, sunt repellat dolore, iste magni quos nihil ducimus libero
+                                    ipsam.
+                                </p>
+                                <button class="btn btn-warning rounded-pill px-5 py-2 fs-5 fw-bold" type="button">Order
+                                    Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Offers Section -->
+    <div class="container py-5">
+        <div class="row g-4 justify-content-center">
+            <!-- Offer 1 -->
+            <div class="col-lg-6 col-md-12" data-aos="fade-right"
+    data-aos-offset="20"
+    data-aos-delay="50"
+    data-aos-duration="10"
+    data-aos-easing="ease-in-out"
+    data-aos-mirror="true"
+    data-aos-once="true"
+    data-aos-anchor-placement="top-center">
+                <div class="bg-dark text-white rounded p-4 d-flex flex-column flex-sm-row align-items-center h-100">
+                    <div
+                        class="flex-shrink-0 mb-3 mb-sm-0 border border-4 border-warning rounded-circle overflow-hidden" >
+                        <img src="https://themewagon.github.io/feane/images/o1.jpg" class="zoom" width="150"
+                            height="150" style="object-fit: cover;" alt="Tasty Thursday">
+                    </div>
+                    <div class="ms-sm-4 text-center text-sm-start">
+                        <h3 class="fs-2 font">Tasty Thursday</h3>
+                        <h1 class="font fw-bold mb-3">20% <span class="fs-4 fw-normal">off</span></h1>
+                        <button type="button" class="btn btn-warning rounded-pill px-4 text-white">Order Now <i
+                                class="fa-solid fa-cart-shopping ms-1"></i></button>
+                    </div>
+                </div>
+            </div>
+            <!-- Offer 2 -->
+            <div class="col-lg-6 col-md-12" data-aos="fade-left"
+    data-aos-offset="20"
+    data-aos-delay="50"
+    data-aos-duration="10"
+    data-aos-easing="ease-in-out"
+    data-aos-mirror="true"
+    data-aos-once="true"
+    data-aos-anchor-placement="top-center" >
+                <div class="bg-dark text-white rounded p-4 d-flex flex-column flex-sm-row align-items-center h-100">
+                    <div
+                        class="flex-shrink-0 mb-3 mb-sm-0 border border-4 border-warning rounded-circle overflow-hidden piza">
+                        <img src="https://themewagon.github.io/feane/images/o2.jpg" class="zoom" width="150"
+                            height="150" style="object-fit: cover;" alt="Pizza Days">
+                    </div>
+                    <div class="ms-sm-4 text-center text-sm-start">
+                        <h3 class="fs-2 font">Pizza Days</h3>
+                        <h1 class="font fw-bold mb-3">15% <span class="fs-4 fw-normal">off</span></h1>
+                        <button type="button" class="btn btn-warning rounded-pill px-4 text-white">Order Now <i
+                                class="fa-solid fa-cart-shopping ms-1"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Form Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-warning text-dark">
+                    <h5 class="modal-title fw-bold" id="exampleModalLabel">Book a Table / Form Details</h5>
+                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form class="row g-3">
+                        <div class="col-md-6">
+                            <label for="firstname1" class="form-label fw-bold">First Name</label>
+                            <input type="text" class="form-control shadow-none" id="firstname1">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="lastname1" class="form-label fw-bold">Last Name</label>
+                            <input type="text" class="form-control shadow-none" id="lastname1">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="email1" class="form-label fw-bold">Email address</label>
+                            <input type="email" class="form-control shadow-none" id="email1">
+                            <div class="form-text">We'll never share your email with anyone else.</div>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="pass1" class="form-label fw-bold">Password</label>
+                            <input type="password" class="form-control shadow-none" id="pass1">
+                        </div>
+                        <div class="col-md-4">
+                            <label for="city1" class="form-label fw-bold">City</label>
+                            <input type="text" class="form-control shadow-none" id="city1">
+                        </div>
+                        <div class="col-md-4">
+                            <label for="state1" class="form-label fw-bold">State</label>
+                            <select class="form-select shadow-none" id="state1" required>
+                                <option selected disabled value="">Choose...</option>
+                                <option>Rajasthan</option>
+                                <option>Punjab</option>
+                                <option>Haryana</option>
+                                <option>Uttar Pradesh</option>
+                                <option>Maharashtra</option>
+                                <option>Odisha</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="country1" class="form-label fw-bold">Country</label>
+                            <select class="form-select shadow-none" id="country1" required>
+                                <option selected disabled value="">Choose...</option>
+                                <option>India</option>
+                                <option>Canada</option>
+                                <option>Australia</option>
+                                <option>England</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label for="address1" class="form-label fw-bold">Address</label>
+                            <textarea class="form-control shadow-none" id="address1" rows="3"></textarea>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input class="form-check-input shadow-none" type="checkbox" id="gridCheck">
+                                <label class="form-check-label" for="gridCheck">Check me out</label>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-warning fw-bold">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- tabs -->
+    <div class="container">
+        <h2 class="font text-center fs-1 my-4">Our Menu</h2>
+        <ul class="nav nav-tabs justify-content-center" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="all-tab" data-bs-toggle="tab" data-bs-target="#all" type="button"
+                    role="tab" aria-controls="all" aria-selected="true">All</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="burger-tab" data-bs-toggle="tab" data-bs-target="#burger" type="button"
+                    role="tab" aria-controls="burger" aria-selected="false">Burger</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pizza-tab" data-bs-toggle="tab" data-bs-target="#pizza" type="button"
+                    role="tab" aria-controls="pizza" aria-selected="false">Pizza</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pasta-tab" data-bs-toggle="tab" data-bs-target="#pasta" type="button"
+                    role="tab" aria-controls="pasta" aria-selected="false">Pasta</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="fries-tab" data-bs-toggle="tab" data-bs-target="#fries" type="button"
+                    role="tab" aria-controls="fries" aria-selected="false">Fries</button>
+            </li>
+        </ul>
+        <div class="tab-content" id="myTabContent">
+            <div class="tab-pane fade show active" id="all" role="tabpanel" aria-labelledby="all-tab">
+                <div class="row">
+                    <div class="col-lg-4 col-md-5 col-sm-12 py-3 my-3">
+                        <div class="card bg-dark" style="width: 18rem;">
+                            <div class="img-box py-5">
+                                <img src="https://themewagon.github.io/feane/images/f1.png" class="zoom2" width="150"
+                                    alt="...">
+                            </div>
+                            <div class="card-body text-white">
+                                <h5 class="card-title">Delicious Pizza</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit,magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h6>$20</h6>
+                                    <a class="text-dark  text-decoration-none mx-2 bg-warning px-2 py-1 rounded-circle"
+                                        href="#"><i class="fa-solid fa-cart-shopping "></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-5 col-sm-12 py-3 my-3">
+                        <div class="card bg-dark" style="width: 18rem;">
+                            <div class="img-box py-5">
+                                <img src="https://themewagon.github.io/feane/images/f2.png" class="zoom2" width="150"
+                                    alt="...">
+                            </div>
+                            <div class="card-body text-white">
+                                <h5 class="card-title">Delicious Burger</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit,magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h6>$20</h6>
+                                    <a class="text-dark  text-decoration-none mx-2 bg-warning px-2 py-1 rounded-circle"
+                                        href="#"><i class="fa-solid fa-cart-shopping "></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-5 col-sm-12 py-3 my-3">
+                        <div class="card bg-dark" style="width: 18rem;">
+                            <div class="img-box py-5">
+                                <img src="https://themewagon.github.io/feane/images/f3.png" class="zoom2" width="150"
+                                    alt="...">
+                            </div>
+                            <div class="card-body text-white">
+                                <h5 class="card-title">Delicious Pizza</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit,magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h6>$20</h6>
+                                    <a class="text-dark  text-decoration-none mx-2 bg-warning px-2 py-1 rounded-circle"
+                                        href="#"><i class="fa-solid fa-cart-shopping "></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-5 col-sm-12 py-3 my-3">
+                        <div class="card bg-dark" style="width: 18rem;">
+                            <div class="img-box py-5">
+                                <img src="https://themewagon.github.io/feane/images/f4.png" class="zoom2" width="200"
+                                    alt="...">
+                            </div>
+                            <div class="card-body text-white">
+                                <h5 class="card-title">Delicious Pasta</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit,magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h6>$20</h6>
+                                    <a class="text-dark  text-decoration-none mx-2 bg-warning px-2 py-1 rounded-circle"
+                                        href="#"><i class="fa-solid fa-cart-shopping "></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-5 col-sm-12 py-3 my-3">
+                        <div class="card bg-dark" style="width: 18rem;">
+                            <div class="img-box py-5">
+                                <img src="https://themewagon.github.io/feane/images/f5.png" class="zoom2" width="200"
+                                    alt="...">
+                            </div>
+                            <div class="card-body text-white">
+                                <h5 class="card-title">French Fries</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit,magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h6>$20</h6>
+                                    <a class="text-dark  text-decoration-none mx-2 bg-warning px-2 py-1 rounded-circle"
+                                        href="#"><i class="fa-solid fa-cart-shopping "></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-5 col-sm-12 py-3 my-3">
+                        <div class="card bg-dark" style="width: 18rem;">
+                            <div class="img-box py-5">
+                                <img src="https://themewagon.github.io/feane/images/f6.png" class="zoom2" width="150"
+                                    alt="...">
+                            </div>
+                            <div class="card-body text-white">
+                                <h5 class="card-title">Delicious Pizza</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit,magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h6>$20</h6>
+                                    <a class="text-dark  text-decoration-none mx-2 bg-warning px-2 py-1 rounded-circle"
+                                        href="#"><i class="fa-solid fa-cart-shopping "></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="burger" role="tabpanel" aria-labelledby="burger-tab">
+                <div class="row">
+                    <div class="col-lg-4 col-md-5 col-sm-12 py-3 my-3">
+                        <div class="card bg-dark" style="width: 18rem;">
+                            <div class="img-box py-5">
+                                <img src="https://themewagon.github.io/feane/images/f1.png" class="zoom2" width="150"
+                                    alt="...">
+                            </div>
+                            <div class="card-body text-white">
+                                <h5 class="card-title">Delicious Pizza</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit,magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h6>$20</h6>
+                                    <a class="text-dark  text-decoration-none mx-2 bg-warning px-2 py-1 rounded-circle"
+                                        href="#"><i class="fa-solid fa-cart-shopping "></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-5 col-sm-12 py-3 my-3">
+                        <div class="card bg-dark" style="width: 18rem;">
+                            <div class="img-box py-5">
+                                <img src="https://themewagon.github.io/feane/images/f2.png" class="zoom2" width="150"
+                                    alt="...">
+                            </div>
+                            <div class="card-body text-white">
+                                <h5 class="card-title">Delicious Burger</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit,magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h6>$20</h6>
+                                    <a class="text-dark  text-decoration-none mx-2 bg-warning px-2 py-1 rounded-circle"
+                                        href="#"><i class="fa-solid fa-cart-shopping "></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="pizza" role="tabpanel" aria-labelledby="pizza-tab">
+                <h1>pizza</h1>
+                <div class="row">
+                    <div class="col-lg-4 col-md-5 col-sm-12 py-3 my-3">
+                        <div class="card bg-dark" style="width: 18rem;">
+                            <div class="img-box py-5">
+                                <img src="https://themewagon.github.io/feane/images/f1.png" class="zoom2" width="150"
+                                    alt="...">
+                            </div>
+                            <div class="card-body text-white">
+                                <h5 class="card-title">Delicious Pizza</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit,magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h6>$20</h6>
+                                    <a class="text-dark  text-decoration-none mx-2 bg-warning px-2 py-1 rounded-circle"
+                                        href="#"><i class="fa-solid fa-cart-shopping "></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-5 col-sm-12 py-3 my-3">
+                        <div class="card bg-dark" style="width: 18rem;">
+                            <div class="img-box py-5">
+                                <img src="https://themewagon.github.io/feane/images/f2.png" class="zoom2" width="150"
+                                    alt="...">
+                            </div>
+                            <div class="card-body text-white">
+                                <h5 class="card-title">Delicious Burger</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit,magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h6>$20</h6>
+                                    <a class="text-dark  text-decoration-none mx-2 bg-warning px-2 py-1 rounded-circle"
+                                        href="#"><i class="fa-solid fa-cart-shopping "></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-5 col-sm-12 py-3 my-3">
+                        <div class="card bg-dark" style="width: 18rem;">
+                            <div class="img-box py-5">
+                                <img src="https://themewagon.github.io/feane/images/f3.png" class="zoom2" width="150"
+                                    alt="...">
+                            </div>
+                            <div class="card-body text-white">
+                                <h5 class="card-title">Delicious Pizza</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit,magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h6>$20</h6>
+                                    <a class="text-dark  text-decoration-none mx-2 bg-warning px-2 py-1 rounded-circle"
+                                        href="#"><i class="fa-solid fa-cart-shopping "></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-5 col-sm-12 py-3 my-3">
+                        <div class="card bg-dark" style="width: 18rem;">
+                            <div class="img-box py-5">
+                                <img src="https://themewagon.github.io/feane/images/f4.png" class="zoom2" width="200"
+                                    alt="...">
+                            </div>
+                            <div class="card-body text-white">
+                                <h5 class="card-title">Delicious Pasta</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit,magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h6>$20</h6>
+                                    <a class="text-dark  text-decoration-none mx-2 bg-warning px-2 py-1 rounded-circle"
+                                        href="#"><i class="fa-solid fa-cart-shopping "></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-5 col-sm-12 py-3 my-3">
+                        <div class="card bg-dark" style="width: 18rem;">
+                            <div class="img-box py-5">
+                                <img src="https://themewagon.github.io/feane/images/f5.png" class="zoom2" width="200"
+                                    alt="...">
+                            </div>
+                            <div class="card-body text-white">
+                                <h5 class="card-title">French Fries</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit,magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h6>$20</h6>
+                                    <a class="text-dark  text-decoration-none mx-2 bg-warning px-2 py-1 rounded-circle"
+                                        href="#"><i class="fa-solid fa-cart-shopping "></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="pasta" role="tabpanel" aria-labelledby="pasta-tab">
+                <div class="row">
+                    <div class="col-lg-4 col-md-5 col-sm-12 py-3 my-3">
+                        <div class="card bg-dark" style="width: 18rem;">
+                            <div class="img-box py-5">
+                                <img src="https://themewagon.github.io/feane/images/f1.png" class="zoom2" width="150"
+                                    alt="...">
+                            </div>
+                            <div class="card-body text-white">
+                                <h5 class="card-title">Delicious Pizza</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo,
+                                    quisquam
+                                    velit,magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <h6>$20</h6>
+                                    <a class="text-dark  text-decoration-none mx-2 bg-warning px-2 py-1 rounded-circle"
+                                        href="#"><i class="fa-solid fa-cart-shopping "></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="pasta" role="tabpanel" aria-labelledby="pasta-tab">
+                <h1>pasta</h1>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Necessitatibus possimus earum
+                    nam cupiditate
+                    officiis voluptatibus commodi illum. Excepturi magni optio corporis dolorem asperiores
+                    consectetur
+                    aliquid soluta perferendis. Totam, ea non.</p>
+            </div>
+            <div class="tab-pane fade" id="fries" role="tabpanel" aria-labelledby="fries-tab">
+                <h1>fries</h1>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row ">
+            <div class="col text-center py-5">
+                <button type="button" class="btn btn-warning px-5 text-white rounded-pill">View
+                    More
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid bg-dark mt-5">
+        <div class="container">
+            <div class="row py-5 align-items-center">
+                <div class="col-lg-6 col-md-6 col-sm-12 text-center">
+                    <img src="https://themewagon.github.io/feane/images/about-img.png" class="img-fluid py-3"
+                        alt="About Us" width="400">
+                </div>
+                <div class="col-lg-6 col-md-6 col-sm-12">
+                    <div class="details text-white">
+                        <h2 class="font mb-3 fs-1">We Are Feane</h2>
+                        <p>
+                            There are many variations of passages of Lorem Ipsum available, but the majority have
+                            suffered alteration in some form, by injected humour, or randomised words which don't look
+                            even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be
+                            sure there isn't anything embarrassing hidden in the middle of text. All
+                        </p>
+                        <button type="button" class="btn btn-warning px-5 text-white rounded-pill">View More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container my-5">
+        <div class="heading_container">
+            <h2 class="font fs-1">Book A Table</h2>
+        </div>
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-sm-12">
+                <div class="form_container">
+                    <form action="#">
+                        <div class="my-3">
+                            <input type="text" class="form-control py-3" placeholder="Your Name"
+                                data-listener-added_dfb6339b="true">
+                        </div>
+                        <div class="my-3">
+                            <input type="text" class="form-control py-3" placeholder="Phone Number"
+                                data-listener-added_dfb6339b="true">
+                        </div>
+                        <div class="my-3">
+                            <input type="email" class="form-control py-3" placeholder="Your Email">
+                        </div>
+                        <div class="input-group mb-3 my-3">
+                            <select class="form-select py-3" id="inputGroupSelect01">
+                                <option selected>How many person</option>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                            </select>
+                        </div>
+                        <div class="my-3">
+                            <input type="date" class="form-control py-3" data-listener-added_dfb6339b="true">
+                        </div>
+                    </form>
+                    <div>
+                        <button type="button" class="btn btn-warning px-5 px-5 text-white rounded-pill">Book
+                            Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12">
+                <div class="mapdata w-100 h-100">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.3577321009598!2d75.76644140876766!3d26.892139660881163!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db58a3057fed5%3A0xdd9892813aee2e89!2sAlram%20Business%20Solutions!5e0!3m2!1sen!2sin!4v1778067850686!5m2!1sen!2sin"
+                        style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                        class="w-100 h-100"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container mb-5">
+        <div class="heading_container text-center m-5">
+            <h2 class="font fs-1">What Says Our Customers</h2>
+        </div>
+        <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-inner px-5">
+                <div class="carousel-item active">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <div class="p-4 bg-dark text-white rounded h-100">
+                                <p class="mb-4">"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam."</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <div>
+                                        <h5 class="mb-1">Moana Michell</h5>
+                                        <h6 class="text-secondary mb-0">magna aliqua</h6>
+                                    </div>
+                                    <img src="https://themewagon.github.io/feane/images/client2.jpg"
+                                        class="rounded-circle border border-2 border-white" width="70" height="70"
+                                        alt="Client">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="p-4 bg-light text-dark rounded h-100 border">
+                                <p class="mb-4">"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam."</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <div>
+                                        <h5 class="mb-1">Moana Michell</h5>
+                                        <h6 class="text-muted mb-0">magna aliqua</h6>
+                                    </div>
+                                    <img src="https://themewagon.github.io/feane/images/client2.jpg"
+                                        class="rounded-circle border border-2 border-dark" width="70" height="70"
+                                        alt="Client">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <div class="p-4 bg-dark text-white rounded h-100">
+                                <p class="mb-4">"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam."</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <div>
+                                        <h5 class="mb-1">John Doe</h5>
+                                        <h6 class="text-secondary mb-0">Web Developer</h6>
+                                    </div>
+                                    <img src="https://themewagon.github.io/feane/images/client2.jpg"
+                                        class="rounded-circle border border-2 border-white" width="70" height="70"
+                                        alt="Client">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="p-4 bg-light text-dark rounded h-100 border">
+                                <p class="mb-4">"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam."</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <div>
+                                        <h5 class="mb-1">Sarah Smith</h5>
+                                        <h6 class="text-muted mb-0">Designer</h6>
+                                    </div>
+                                    <img src="https://themewagon.github.io/feane/images/client1.jpg"
+                                        class="rounded-circle border border-2 border-dark" width="70" height="70"
+                                        alt="Client">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <div class="p-4 bg-dark text-white rounded h-100">
+                                <p class="mb-4">"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam."</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <div>
+                                        <h5 class="mb-1">Alex Johnson</h5>
+                                        <h6 class="text-secondary mb-0">Manager</h6>
+                                    </div>
+                                    <img src="https://themewagon.github.io/feane/images/client1.jpg"
+                                        class="rounded-circle border border-2 border-white" width="70" height="70"
+                                        alt="Client">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="p-4 bg-light text-dark rounded h-100 border">
+                                <p class="mb-4">"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam."</p>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <div>
+                                        <h5 class="mb-1">Emily Davis</h5>
+                                        <h6 class="text-muted mb-0">Analyst</h6>
+                                    </div>
+                                    <img src="https://themewagon.github.io/feane/images/client1.jpg"
+                                        class="rounded-circle border border-2 border-dark" width="70" height="70"
+                                        alt="Client">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+    <div class="footer bg-dark py-4">
+        <div class="container">
+            <div class="row align-items-center justify-content-between">
+                <div class="col-lg-4 col-md-4 col-sm-12">
+                    <div class="text-center text-white">
+                        <h5 class="font fs-2 my-4">Contact Us</h5>
+                        <div class="text-white">
+                            <div class="py-2">
+                                <a href="#" class="text-white text-decoration-none">
+                                    <i class="fa fa-map-marker" aria-hidden="true"></i> Location
+                                </a>
+                            </div>
+                            <div>
+                                <a href="#" class="text-white text-decoration-none">
+                                    <i class="fa fa-phone" aria-hidden="true"></i> Call-12345678910
+                                </a>
+                            </div>
+                            <div class="py-2">
+                                <a href="#" class="text-white text-decoration-none">
+                                    <i class="fa fa-envelope" aria-hidden="true"></i> demo@gmail.com
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12">
+                    <div class="text-center text-white py-3 mt-2">
+                        <h5 class="font fs-1 mt-5">Feane</h5>
+                    </div>
+                    <div class="text-white text-center">
+                        <span>
+                            Necessary, making this the first true generator on the Internet. It uses a dictionary of
+                            over 200 Latin words, combined with
+                        </span>
+                    </div>
+                    <div class="sociallogo text-center py-3">
+                        <a href="#" class="px-1 text-decoration-none py-2 px-2 hovera mx-1 bg-light rounded-circle text-dark d-inline-flex aligh-items-center justify-content-center ">
+                            <i class="fa-brands fa-facebook fs-6 "></i>
+                        </a>
+                        <a href="#" class="px-1 text-decoration-none py-2 px-2 hovera mx-1 bg-light rounded-circle text-dark d-inline-flex aligh-items-center justify-content-center ">
+                            <i class="fa-brands fa-twitter "></i>
+                        </a>
+                        <a href="#" class="px-1 text-decoration-none py-2 px-2 hovera mx-1 bg-light rounded-circle text-dark d-inline-flex aligh-items-center justify-content-center ">
+                            <i class="fa-brands fa-linkedin-in "></i>
+                        </a>
+                        <a href="#" class="px-1 text-decoration-none py-2 px-2 hovera mx-1 bg-light rounded-circle text-dark d-inline-flex aligh-items-center justify-content-center ">
+                            <i class="fa-brands fa-instagram "></i>
+                        </a>
+                        <a href="#" class="px-1 text-decoration-none py-2 px-2 hovera mx-1 bg-light rounded-circle text-dark d-inline-flex aligh-items-center justify-content-center ">
+                            <i class="fa-brands fa-pinterest-p "></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12">
+                    <div class="text-white text-center">
+                        <h5 class="font fs-2 pb-1">Opening Hours</h5>
+                        <p>Everyday</p>
+                        <p>10.00 Am -10.00 Pm</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-white my-5 text-center">
+                <h5>© 2026 All Rights Reserved</h5>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
